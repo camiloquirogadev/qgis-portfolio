@@ -17,3 +17,39 @@
   color: var(--ink-soft);
 }
 .mark svg { display: block; }
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* link de navegación (ej. "Atlas de provincias") */
+.nav {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+  transition: color .2s, border-color .2s;
+}
+.nav:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+/* link de volver */
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  text-decoration: none;
+  transition: color .2s;
+}
+.back svg { display: block; }
+.back:hover { color: var(--accent); }

@@ -1,0 +1,27 @@
+.viewer {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--surface-2);
+  box-shadow: var(--shadow);
+  /* marco fino tipo lámina, igual que las del portafolio */
+  outline: 1px solid var(--neat);
+  outline-offset: -7px;
+}
+
+.frame {
+  display: block;
+  width: 100%;
+  height: min(82vh, 920px);
+  border: 0;
+}
+
+.fallback {
+  margin: 0;
+  padding: 40px 24px;
+  text-align: center;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+.fallback a { color: var(--accent); }
