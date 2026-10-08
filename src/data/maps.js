@@ -9,7 +9,8 @@ import perfil from '../assets/perfil.jpg'
 export const maps = [
   {
     id: 'p1',
-    index: 'Lámina 01',
+    materia: 'Geografía Física',
+    date: '2026-09-07',
     eyebrow: 'Batimetría · Océano Atlántico Sur',
     unit: 'Unidad 2',
     img: atlantico,
@@ -35,7 +36,8 @@ export const maps = [
   },
   {
     id: 'p2',
-    index: 'Lámina 02',
+    materia: 'Geografía Física',
+    date: '2026-09-14',
     eyebrow: 'Coropletas · Precipitación (BIO12) · Argentina',
     unit: 'Unidad 3',
     img: precipitacion,
@@ -56,7 +58,8 @@ export const maps = [
   },
   {
     id: 'p3',
-    index: 'Lámina 03',
+    materia: 'Geografía Física',
+    date: '2026-09-21',
     eyebrow: 'Interpolación · Temperatura · Misiones',
     unit: 'Unidad 4',
     img: temperatura,
@@ -77,7 +80,8 @@ export const maps = [
   },
   {
     id: 'p4',
-    index: 'Lámina 04',
+    materia: 'Geografía Física',
+    date: '2026-09-28',
     eyebrow: 'Teledetección · Fragmentación del monte · Sgo. del Estero',
     unit: 'Unidad 5',
     img: fragmentacion,
@@ -98,7 +102,8 @@ export const maps = [
   },
   {
     id: 'p5',
-    index: 'Lámina 05',
+    materia: 'SIG I',
+    date: '2026-07-24',
     eyebrow: 'Mapa temático · Partido de Moreno',
     unit: 'Unidad 8',
     img: moreno,

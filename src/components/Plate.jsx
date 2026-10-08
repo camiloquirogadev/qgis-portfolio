@@ -2,7 +2,7 @@ import MapFrame from './MapFrame.jsx'
 import TitleBlock from './TitleBlock.jsx'
 import styles from './Plate.module.css'
 
-export default function Plate({ map, order, onOpen }) {
+export default function Plate({ map, index, order, onOpen }) {
   const flip = order % 2 === 1                 // las impares dan vuelta el lado del mapa
   const delay = `${0.34 + order * 0.14}s`      // escalono la entrada
 
@@ -13,7 +13,7 @@ export default function Plate({ map, order, onOpen }) {
       style={{ animationDelay: delay }}
     >
       <p className={styles.index}>
-        <b>{map.index}</b> <span>{map.eyebrow}</span>
+        <b>{index}</b> <span>{map.eyebrow}</span>
         <span className={styles.rule} /> <span>{map.unit}</span>
       </p>
 

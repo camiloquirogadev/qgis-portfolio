@@ -55,7 +55,7 @@
   font-family: var(--font-sans);
   font-size: 11px;
   letter-spacing: .04em;
-  color: var(--accent-deep);
+  color: var(--tag-ink);
   background: var(--accent-tint);
   padding: 4px 10px;
   border-radius: 999px;

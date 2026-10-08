@@ -4,6 +4,7 @@
   justify-content: space-between;
   gap: 16px;
   padding: 18px 0 0;
+  flex-wrap: wrap;
 }
 
 .mark {
@@ -15,17 +16,28 @@
   letter-spacing: .14em;
   text-transform: uppercase;
   color: var(--ink-soft);
+  text-decoration: none;
+  transition: color .2s;
 }
+.mark:hover { color: var(--accent); }
 .mark svg { display: block; }
 
 .right {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px 18px;
+  flex-wrap: wrap;
 }
 
-/* link de navegación (ej. "Atlas de provincias") */
 .nav {
+  display: flex;
+  align-items: center;
+  gap: 6px 18px;
+  flex-wrap: wrap;
+}
+
+/* botón por materia */
+.navlink {
   font-family: var(--font-sans);
   font-size: 12px;
   letter-spacing: .14em;
@@ -36,20 +48,10 @@
   border-bottom: 1px solid transparent;
   transition: color .2s, border-color .2s;
 }
-.nav:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.navlink:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.navlink.active { color: var(--accent); border-bottom-color: var(--accent); }
 
-/* link de volver */
-.back {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-family: var(--font-sans);
-  font-size: 12px;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: var(--ink-soft);
-  text-decoration: none;
-  transition: color .2s;
+@media (max-width: 560px) {
+  .nav { gap: 6px 14px; }
+  .navlink { font-size: 11px; letter-spacing: .1em; }
 }
-.back svg { display: block; }
-.back:hover { color: var(--accent); }

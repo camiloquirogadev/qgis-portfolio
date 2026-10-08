@@ -9,12 +9,26 @@ body {
   font-family: var(--font-sans);
   line-height: 1.6;
   letter-spacing: .005em;
-  /* grilla de fondo tipo papel milimetrado */
+}
+
+/* grilla de fondo tipo papel milimetrado, con deriva diagonal lenta.
+   va en un ::before fijo y se mueve con transform (suave, sin repaint). */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -40px;
+  z-index: -1;
+  pointer-events: none;
   background-image:
     linear-gradient(var(--line) 1px, transparent 1px),
     linear-gradient(90deg, var(--line) 1px, transparent 1px);
   background-size: 34px 34px, 34px 34px;
-  background-position: -1px -1px;
+  animation: gridDrift 14s linear infinite;
+}
+/* 34px = un cuadro exacto, así el loop no tiene cortes */
+@keyframes gridDrift {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(34px, 34px, 0); }
 }
 
 img { max-width: 100%; }
