@@ -25,6 +25,17 @@ npm run dev      # http://localhost:5173
 npm run build    # queda en dist/
 ```
 
+## Tests
+
+```bash
+npm test
+```
+
+Chequean que `slug()` genere siempre el mismo ancla (de eso dependen el nav y los
+id de cada sección) y que cada lámina de `maps.js` tenga lo que el `<Plate>`
+necesita: título, imagen, epígrafe, alt y fecha ISO. Es la red para cuando sumo
+un mapa nuevo.
+
 ## Cómo está armado
 
 - `src/data/maps.js` — los mapas (esto es lo que toco para sumar uno)
